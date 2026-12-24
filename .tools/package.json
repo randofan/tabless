@@ -1,0 +1,1 @@
+{"name":"tabless-tools","private":true,"description":"Pinned build tools for vendor/kitesurf","dependencies":{"@bazel/bazelisk":"^1.26.0","pnpm":"9.15.4"}}

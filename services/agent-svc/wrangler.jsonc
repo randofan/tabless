@@ -1,0 +1,15 @@
+{
+  "name": "tabless-agent",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-09-11",
+  "services": [{ "binding": "BROWSER", "service": "tabless-browser" }],
+  "durable_objects": { "bindings": [{ "name": "SESSION", "class_name": "Session" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Session"] }],
+  "vars": {
+    "SHELL_ORIGINS": "http://localhost:5173,http://127.0.0.1:5173",
+    "SITES": { "studio": "http://localhost:8791/", "carrier": "http://localhost:8793/track", "tables": "http://localhost:8794/" },
+    // Any OpenRouter model id; override in .dev.vars.
+    "PLANNER_MODEL": "deepseek/deepseek-v4.1-flash-1214",
+    "JEV_MODEL": "typesafe/jev-1.13"
+  }
+}

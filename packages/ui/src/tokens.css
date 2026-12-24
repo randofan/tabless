@@ -1,0 +1,61 @@
+/* Tabless — generated from tokens.json */
+:root, [data-theme="dark"] {
+  --surface-0: #262627;
+  --surface-1: #313133;
+  --surface-2: #3c3c3f;
+  --surface-3: #4d4d51;
+  --line: #454549;
+  --line-strong: #a0a0a4;
+  --ink: #f3f2ef;
+  --ink-muted: #c6c6c9;
+  --screen: #000000;
+  --paper: #f1f0ec;
+  --on-paper: #1f1f20;
+  --on-paper-muted: #626265;
+  --paper-line: #cbcac5;
+  --live: #ff9150;
+  --live-on-paper: #b8430c;
+  --good: #7bd6a0;
+  --critical: #ff9c8f;
+  --coral: #f26a5c;
+  --on-coral: #240806;
+  --amber: #e0b068;
+  --on-amber: #221704;
+  --on-amber-muted: #5b4310;
+  --rose: #f0b6ad;
+  --on-rose: #2d100d;
+  --on-rose-muted: #6f352e;
+  --sky: #86bfe6;
+  --on-sky: #0a1e2c;
+  --on-sky-muted: #2b4d66;
+  --sage: #b3c7a0;
+  --on-sage: #151f0e;
+  --on-sage-muted: #3f5130;
+  --lilac: #c9b6ea;
+  --on-lilac: #1b1030;
+  --on-lilac-muted: #4c3d6b;
+  --shadow-float: 0 14px 40px rgba(0, 0, 0, 0.5);
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-pill: 999px;
+  --rail: 28px;
+  --side: 288px;
+  --page: 1120px;
+  --font-sans: Archivo, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, Menlo, monospace;
+}
+.lead { font-family: var(--font-sans); font-size: 21px; line-height: 27px; font-weight: 600; letter-spacing: -0.015em; }
+.title { font-family: var(--font-sans); font-size: 19px; line-height: 23px; font-weight: 650; letter-spacing: -0.01em; }
+.figure { font-family: var(--font-sans); font-size: 27px; line-height: 27px; font-weight: 700; font-stretch: 75%; letter-spacing: -0.01em; }
+.body { font-family: var(--font-sans); font-size: 15px; line-height: 22px; font-weight: 400; }
+.small { font-family: var(--font-sans); font-size: 13px; line-height: 18px; font-weight: 450; }
+.button { font-family: var(--font-sans); font-size: 13px; line-height: 16px; font-weight: 650; }
+.tool { font-family: var(--font-mono); font-size: 11px; line-height: 16px; font-weight: 400; }

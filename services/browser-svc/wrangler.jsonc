@@ -1,0 +1,9 @@
+{
+  "name": "tabless-browser",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-09-11",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": { "KITESURF_WS": "ws://127.0.0.1:8787/devtools/browser" },
+  "durable_objects": { "bindings": [{ "name": "TASK", "class_name": "BrowserTask" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["BrowserTask"] }]
+}

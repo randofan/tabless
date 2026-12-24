@@ -1,0 +1,12 @@
+node_modules/
+.wrangler/
+dist/
+.dev.vars
+.env
+vendor/kitesurf/
+.tools/node_modules/
+test-results/
+playwright-report/
+*.log
+.DS_Store
+.logs/

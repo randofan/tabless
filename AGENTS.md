@@ -1,0 +1,22 @@
+# For coding agents
+
+- UI values come only from the custom properties in `packages/ui/src/tokens.css`. Never hard-code a colour, size or radius. Change the design system first, then copy its `tokens.css` here.
+- The agent never knows which source it's dealing with. What's special about one goes in its file in `services/agent-svc/src/sources`, using only `source.ts`; if `core.ts` or the shell would need to name a source, `source.ts` is missing something. What several share goes in a kind, such as `booking.ts`.
+- Cards are made of the blocks in `packages/catalog`. Prefer them to a new one: only add a block that more than one source could use. Video and Papers are the two exceptions.
+- A block takes its source's colour from the palette, through `site-*`; what the person talks with is `paper`. No outlined cards, tinted icon squares, status dots or pills (the question bar is the one pill).
+- One `btn-primary` per card. `live` only while working. Status colours always sit beside a word. No emoji, no exclamation marks, sentence case.
+- Quick things (a parcel, a booking) happen in their card. Things to sink into (a video, a paper) open in a `View` over the whole window, closed by its button or Escape.
+- A notification is an inbox line, not a thing of its own. A source's `note` adds a line quietly; `arrive` adds one that came by itself, at the top. Each line shares its card's id and links to it.
+- A line's only controls are the two answers to a question about the person's plan. Switching only swaps what waits for approval.
+- Only surface what the person can act on. When that stops being true (a class fills up, a package is just on its way), take the card and its line away and keep watching quietly. Showing something because they asked for it is fine.
+- Set off notifications at `/?dev` (`DevPanel.tsx`). The buttons are each source's `trials`. They must go through the real check, not fake a line.
+- Something resolved goes through `finish` in `core.ts`, which takes its card and line away and keeps the line under Finished. Put anything needed later, such as a confirmation number, in that line.
+- With the inbox out of sight, its top line peeks in by itself (`Peek.tsx`). It says nothing the inbox doesn't.
+- A source's `check` and `start` compare plain values. Filling the page and watching never call a model.
+- The app is always dark, on neutral gray. Check new UI at `/design`, and under reduced motion.
+- Parts talk only through `packages/contracts`. `services/agent-svc/src/core.ts` has no Cloudflare imports, so tests run it with fakes.
+- Card values are copied from tool results; models write only headlines and answers. Jev only picks and orders blocks, and only for something that was asked: pass `request` to `show` then, and never for papers.
+- Anything that commits is a source's `offers`, which run only after Approve. Save to Notion is the exception: the press is the approval, so no tool or model may ever call it, and `notion.ts` only searches, reads and inserts: never add a tool that changes or deletes. Paper titles and notes never go to a model or a log. Sign-ins, keys and tokens never go to the shell. The tracking number never goes to a model, a log or the shell.
+- `vendor/kitesurf` is Cloudflare's Kitesurf, unmodified and not in git: never edit it. To update it, change `COMMIT` in `scripts/setup.mjs`.
+- Tools for pages without WebMCP live in `packages/adapters`. `open` in `browser-svc` adds them over DevTools before the page's own scripts run, so an adapter must wait for what it reads.
+- Run `npm test` and `npm run typecheck` before finishing. Test with models off (`npm run reset -- --no-models`) unless the change needs one.

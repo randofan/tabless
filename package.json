@@ -1,0 +1,47 @@
+{
+  "name": "tabless",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "node scripts/dev.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "reset": "node scripts/reset.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test:live": "node scripts/live-check.mjs",
+    "test:e2e": "playwright test -c e2e/playwright.config.ts"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261123.1",
+    "@playwright/test": "^1.66.1",
+    "@testing-library/react": "^16.0.0",
+    "@types/node": "^25.6.2",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "*",
+    "esbuild": "*",
+    "jsdom": "*",
+    "typescript": "*",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.176.2",
+    "@tabless/contracts": "workspace:*",
+    "@tabless/catalog": "workspace:*",
+    "@tabless/openrouter": "workspace:*",
+    "@tabless/fixtures": "workspace:*",
+    "@tabless/webmcp": "workspace:*",
+    "@tabless/adapters": "workspace:*",
+    "@tabless/compose": "workspace:*",
+    "@tabless/watch": "workspace:*",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "lucide-react": "1.94.0",
+    "@testing-library/dom": "^10.4.0"
+  }
+}

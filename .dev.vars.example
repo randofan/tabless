@@ -1,0 +1,15 @@
+# Copy to .dev.vars (npm run setup does this for you). Never commit .dev.vars.
+# Everything here is optional. Notion, OpenRouter and YouTube are set up in the app, under Set up connections.
+
+# A key to use instead of signing in to OpenRouter. https://openrouter.ai/settings/keys
+OPENROUTER_API_KEY=
+
+# A real UPS tracking number. Empty means the built-in mock carrier, Parcelway.
+DEMO_TRACKING_NUMBER=
+
+# Set to "mock" to use Parcelway even when a UPS number is set.
+#CARRIER=
+# Always use this one video, so takes are repeatable.
+#DEMO_VIDEO_ID=
+# Any OpenRouter model id that supports tools and structured outputs.
+#PLANNER_MODEL=

@@ -1,0 +1,8 @@
+{
+  "name": "tabless-tables",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-09-11",
+  "assets": { "directory": "./dist", "binding": "ASSETS" },
+  "durable_objects": { "bindings": [{ "name": "STORE", "class_name": "TableStore" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["TableStore"] }]
+}
